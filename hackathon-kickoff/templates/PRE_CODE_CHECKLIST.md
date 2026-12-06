@@ -32,8 +32,10 @@
 ## Gate 3: Polish, Launch & Pitch Rehearsal (Final 25% of Time)
 - [ ] **Run `github-launch` Skill:** Animated SVG demo banner in `README.md`, 30-second copy-paste quickstart, `MIT License`, `CONTRIBUTING.md`, passing `.github/workflows/ci.yml`, zero leaked secrets.
 - [ ] **Incognito Browser Test:** Tested live hosted URL (`.onrender.com` / `.vercel.app`) in an Incognito window with zero local cache/cookies.
-- [ ] **Backup Video Recorded:** Recorded a clean 60–90 second local screen capture (`MP4` / Loom) in case live Wi-Fi fails.
-- [ ] **Run `hackathon-pitch` Skill:** Generated 3-minute timed script + Devpost submission text and practiced out loud twice.
+- [ ] **T-90m Audio & Video Setup:** Browser zoomed to `125%`, Do Not Disturb ON, wired headphones (or Output=Headphones / Input=Built-in Mic to avoid Bluetooth 8kHz muffled audio), **10-second test clip** verified.
+- [ ] **T-40m YouTube `Unlisted` Upload (`1080p 30fps MP4`, NOT 4K `.mov`):** Uploaded to YouTube as **Unlisted** (never Private!) at least 40 minutes before deadline and verified in Incognito.
+- [ ] **T-25m Early Devpost Submit:** Submitted form 25 minutes early (can still edit until `00:00`, zero last-minute lockout risk).
+- [ ] **Run `hackathon-pitch` Skill:** Generated 3-minute video script + 2-minute live Q&A points + Devpost text.
 
 ---
 
