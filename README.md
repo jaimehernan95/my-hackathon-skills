@@ -48,6 +48,7 @@ Once cloned into `.gemini/config/skills`, every skill works automatically inside
 - [`hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md`](hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md) — Gate 0 → Gate 4 execution checklist
 - [`hackathon-kickoff/templates/PRD_TEMPLATE.md`](hackathon-kickoff/templates/PRD_TEMPLATE.md) — 1-page Hackathon PRD with P0 & "Do Not Touch" kill list
 - [`hackathon-kickoff/templates/ARCHITECTURE_DIAGRAM.md`](hackathon-kickoff/templates/ARCHITECTURE_DIAGRAM.md) — Mermaid System, Sequence & Sandbox boundary templates
+- [`hackathon-pitch/templates/VIDEO_AUDIO_UPLOAD_CHECKLIST.md`](hackathon-pitch/templates/VIDEO_AUDIO_UPLOAD_CHECKLIST.md) — 3m video + 2m Q&A, mic/headphone setup & T-90m YouTube upload countdown
 - [`hackathon-retro/lessons/RETRO_LOG.md`](hackathon-retro/lessons/RETRO_LOG.md) — Standing rules & post-hackathon continuous improvement log
 
 ## License

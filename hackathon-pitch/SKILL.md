@@ -9,7 +9,7 @@ description: >-
 
 # Hackathon Pitch, Video Recording & Submission Runbook
 
-Read `docs/PRD.md`, `docs/ARCHITECTURE.md`, and `README.md`, then produce all four deliverables below.
+Read `docs/PRD.md`, `docs/ARCHITECTURE.md`, and `README.md`, and always walk the user through [VIDEO_AUDIO_UPLOAD_CHECKLIST.md](./templates/VIDEO_AUDIO_UPLOAD_CHECKLIST.md) alongside all four deliverables below.
 
 ---
 

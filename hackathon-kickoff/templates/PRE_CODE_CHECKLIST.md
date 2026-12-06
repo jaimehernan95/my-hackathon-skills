@@ -12,6 +12,7 @@
 - [ ] **`docs/ARCHITECTURE.md` Drawn:** Mermaid system diagram + Golden Demo sequence diagram + "Real vs. Mocked" fallback table complete.
 - [ ] **Zero-Key / Offline Fallback Planned:** Decided how the demo still runs if Wi-Fi, K8s, or an LLM API goes down during judging (`DEMO_SANDBOX=true` / seeded realistic data).
 - [ ] **Repo & `.gitignore` Initialized:** `.env` ignored from commit #1, `.env.example` created.
+- [ ] **Video & Mic Gear Pre-Checked (Don't Wait Until Hour 23):** Verified YouTube upload access, recorder set to `1080p 30fps MP4` (not 4K `.mov`), and wired headphones (or Output=Headphones / Input=Built-in Mic) ready.
 
 ---
 
