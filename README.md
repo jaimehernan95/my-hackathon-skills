@@ -1,37 +1,55 @@
-# Personal Hackathon & GitHub Skills Pipeline
+# AI Hackathon OS — Self-Improving Skills Pipeline
 
-Installed globally at `~/.gemini/config/skills/` so every skill works automatically across **any project folder** in Antigravity.
+[![License: MIT](https://img.shields.io/badge/License-MIT-zinc.svg)](LICENSE)
 
-## The End-to-End Hackathon Pipeline
-
-| Stage | Skill Name | Trigger Phrase (Say This in Chat) | What It Produces |
-|---|---|---|---|
-| **0 · Before Coding** | `hackathon-kickoff` | *"Run `hackathon-kickoff` for [idea]"* | Reads past lessons (`RETRO_LOG.md`), runs a 5-min scoping interview, and writes `docs/CHECKLIST.md`, `docs/PRD.md`, and `docs/ARCHITECTURE.md` (3 Mermaid diagrams) **before any code is written**. |
-| **1 · First GitHub Push** | `github-launch` | *"Run `github-launch`"* | Secret audit, `.gitignore`, human-crafted UI check, animated SVG hero, 30s quickstart, `render.yaml` sandbox, `MIT License`, `CONTRIBUTING.md`, and `.github/workflows/ci.yml`. |
-| **2 · Final Hour** | `hackathon-pitch` | *"Run `hackathon-pitch`"* | Timed 3-minute live demo script + copy-paste Devpost / DoraHacks submission + Incognito/video check. |
-| **3 · After Judging** | `hackathon-retro` | *"Run `hackathon-retro`"* | 3-minute debrief that appends to `RETRO_LOG.md` and upgrades `PRE_CODE_CHECKLIST.md` so the next hackathon starts smarter. |
-| **Sync (2 Computers)** | `hackathon-drive-sync` | *"Sync my hackathon skills to/from Google Drive"* | Pushes or pulls this entire `skills/` folder via Google Drive (`AI-Hackathon-OS`) or Git. |
+Portable global skills pack for **Google Antigravity** (`~/.gemini/config/skills/`). Enforces a structured **Pre-Code PRD & Architecture Gate**, **Production Open-Source Launch**, **3-Minute Demo Pitch**, and **Post-Hackathon Retro Loop** across any Windows PC or Mac.
 
 ---
 
-## Pulling These Skills onto Computer #2
+## One-Line Install (Any New Mac or Windows PC)
 
-### Method A: Via Git (Fastest — Just Like Your Work Pipeline Skills)
-1. Create a private (or public) GitHub repo named `my-hackathon-skills`.
-2. Push once from Computer 1:
-   ```bash
-   cd ~/.gemini/config/skills
-   git remote add origin https://github.com/jaimehernan95/my-hackathon-skills.git
-   git push -u origin main
-   ```
-3. Pull on Computer 2 anytime:
-   ```bash
-   git clone https://github.com/jaimehernan95/my-hackathon-skills.git ~/.gemini/config/skills
-   # Later before Hackathon #2:
-   cd ~/.gemini/config/skills && git pull
-   ```
+### Windows (PowerShell — Work PC)
+```powershell
+git clone https://github.com/jaimehernan95/my-hackathon-skills.git "$HOME\.gemini\config\skills"
+```
+*(If the `skills` folder already exists on that PC:)*
+```powershell
+if (Test-Path "$HOME\.gemini\config\skills\.git") { git -C "$HOME\.gemini\config\skills" pull } else { git clone https://github.com/jaimehernan95/my-hackathon-skills.git "$HOME\.gemini\config\skills-tmp"; Copy-Item -Path "$HOME\.gemini\config\skills-tmp\*" -Destination "$HOME\.gemini\config\skills" -Recurse -Force; Remove-Item "$HOME\.gemini\config\skills-tmp" -Recurse -Force }
+```
 
-### Method B: Via Google Drive (`gdrive` Plugin)
-1. Install the **Google Drive** plugin in Antigravity on Computer 2 and click **Sign in**.
-2. Say in chat:
-   > *"Pull my `AI-Hackathon-OS` folder from Google Drive into `~/.gemini/config/skills`."*
+### macOS / Linux
+```bash
+git clone https://github.com/jaimehernan95/my-hackathon-skills.git ~/.gemini/config/skills
+```
+
+### Pull Latest Improvements Before Every Hackathon
+```bash
+git -C ~/.gemini/config/skills pull
+```
+
+---
+
+## The 5-Stage Hackathon Pipeline
+
+Once cloned into `.gemini/config/skills`, every skill works automatically inside **any** project folder:
+
+| Stage | Skill | What to Say in Chat | Output |
+|---|---|---|---|
+| **0 · Pre-Code Gate** | [`hackathon-kickoff`](hackathon-kickoff/SKILL.md) | *"Run `hackathon-kickoff` for [idea]"* | Reads past lessons ([`RETRO_LOG.md`](hackathon-retro/lessons/RETRO_LOG.md)), runs a 5-min scoping interview, and creates `docs/CHECKLIST.md`, `docs/PRD.md`, and `docs/ARCHITECTURE.md` (3 Mermaid diagrams) **before writing code**. |
+| **1 · First Push** | [`github-launch`](github-launch/SKILL.md) | *"Run `github-launch`"* | Secret audit, safe `.gitignore`, human-crafted UI check (no AI emojis/gradients), animated SVG hero, `render.yaml` free cloud sandbox, `MIT License`, `CONTRIBUTING.md`, and GitHub Actions CI. |
+| **2 · Demo & Devpost** | [`hackathon-pitch`](hackathon-pitch/SKILL.md) | *"Run `hackathon-pitch`"* | Timed 3-minute live demo script + copy-paste Devpost/DoraHacks submission + Incognito/video check. |
+| **3 · Improve Process** | [`hackathon-retro`](hackathon-retro/SKILL.md) | *"Run `hackathon-retro`"* | 3-minute debrief after judging that updates `RETRO_LOG.md` and [`PRE_CODE_CHECKLIST.md`](hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md) for the next hackathon. |
+| **Backup Sync** | [`hackathon-drive-sync`](hackathon-drive-sync/SKILL.md) | *"Run `hackathon-drive-sync`"* | Mirrors this folder to/from Google Drive (`AI-Hackathon-OS`) as an extra cloud backup. |
+
+---
+
+## Included Templates
+
+- [`hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md`](hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md) — Gate 0 → Gate 4 execution checklist
+- [`hackathon-kickoff/templates/PRD_TEMPLATE.md`](hackathon-kickoff/templates/PRD_TEMPLATE.md) — 1-page Hackathon PRD with P0 & "Do Not Touch" kill list
+- [`hackathon-kickoff/templates/ARCHITECTURE_DIAGRAM.md`](hackathon-kickoff/templates/ARCHITECTURE_DIAGRAM.md) — Mermaid System, Sequence & Sandbox boundary templates
+- [`hackathon-retro/lessons/RETRO_LOG.md`](hackathon-retro/lessons/RETRO_LOG.md) — Standing rules & post-hackathon continuous improvement log
+
+## License
+
+Released under the [MIT License](LICENSE).

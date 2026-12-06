@@ -10,11 +10,7 @@ description: >-
 
 # Hackathon Skills Cross-Computer Sync (`AI-Hackathon-OS`)
 
-Keeps `~/.gemini/config/skills/` synchronized across Computer 1 and Computer 2 using **Google Drive (`gdrive` CLI)** or **Git**.
-
-- **Primary Google Drive Folder:** `AI-Hackathon-OS`
-- **Folder ID:** `1YHn4us3hvM7AaKupwkaHChRrvcxEPPi5`
-- **Web URL:** `https://drive.google.com/drive/folders/1YHn4us3hvM7AaKupwkaHChRrvcxEPPi5`
+Keeps `~/.gemini/config/skills/` synchronized across Computer 1 and Computer 2 using **Git (`my-hackathon-skills`)** and **Google Drive (`AI-Hackathon-OS` folder)** as a backup.
 
 ## Folder Layout Synced
 ```text
