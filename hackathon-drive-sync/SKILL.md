@@ -12,6 +12,10 @@ description: >-
 
 Keeps `~/.gemini/config/skills/` synchronized across Computer 1 and Computer 2 using **Google Drive (`gdrive` CLI)** or **Git**.
 
+- **Primary Google Drive Folder:** `AI-Hackathon-OS`
+- **Folder ID:** `1YHn4us3hvM7AaKupwkaHChRrvcxEPPi5`
+- **Web URL:** `https://drive.google.com/drive/folders/1YHn4us3hvM7AaKupwkaHChRrvcxEPPi5`
+
 ## Folder Layout Synced
 ```text
 ~/.gemini/config/skills/
