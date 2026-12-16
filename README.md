@@ -33,11 +33,25 @@ git -C ~/.gemini/config/skills pull
 
 Once cloned into `.gemini/config/skills`, every skill works automatically inside **any** project folder:
 
+### Fast Kickoff Input
+
+Start with what you know; unknown details can be marked `TBD` and filled only if they change the plan:
+
+```text
+Run hackathon-kickoff.
+Idea / user / problem:
+Event duration + judging criteria:
+Stack or sponsor tools (if known):
+The demo outcome I want:
+Constraints (team, budget, APIs):
+Use quick-start mode; reuse these details and don't ask me to repeat them.
+```
+
 | Stage | Skill | What to Say in Chat | Output |
 |---|---|---|---|
-| **0 · Pre-Code Gate** | [`hackathon-kickoff`](hackathon-kickoff/SKILL.md) | *"Run `hackathon-kickoff` for [idea]"* | Reads past lessons ([`RETRO_LOG.md`](hackathon-retro/lessons/RETRO_LOG.md)), runs a 5-min scoping interview, and creates `docs/CHECKLIST.md`, `docs/PRD.md`, and `docs/ARCHITECTURE.md` (3 Mermaid diagrams) **before writing code**. |
-| **1 · First Push** | [`github-launch`](github-launch/SKILL.md) | *"Run `github-launch`"* | Secret audit, safe `.gitignore`, human-crafted UI check (no AI emojis/gradients), animated SVG hero, `render.yaml` free cloud sandbox, `MIT License`, `CONTRIBUTING.md`, and GitHub Actions CI. |
-| **2 · Demo & Devpost** | [`hackathon-pitch`](hackathon-pitch/SKILL.md) | *"Run `hackathon-pitch`"* | Timed 3-minute live demo script + copy-paste Devpost/DoraHacks submission + Incognito/video check. |
+| **0 · Pre-Code Gate** | [`hackathon-kickoff`](hackathon-kickoff/SKILL.md) | *"Run `hackathon-kickoff` for [idea]"* | Reuses known facts, targets a 3-minute intake, then drafts PRD, architecture, UI, and security checklists before coding. |
+| **1 · First Push** | [`github-launch`](github-launch/SKILL.md) | *"Run `github-launch`"* | Secret and security review, product-fit UI check, open-source launch docs, and CI guidance. |
+| **2 · Demo & Devpost** | [`hackathon-pitch`](hackathon-pitch/SKILL.md) | *"Run `hackathon-pitch`"* | Natural, timed 3-minute demo script built from project facts + copy-paste submission + recording/link checks. |
 | **3 · Improve Process** | [`hackathon-retro`](hackathon-retro/SKILL.md) | *"Run `hackathon-retro`"* | 3-minute debrief after judging that updates `RETRO_LOG.md` and [`PRE_CODE_CHECKLIST.md`](hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md) for the next hackathon. |
 | **Backup Sync** | [`hackathon-drive-sync`](hackathon-drive-sync/SKILL.md) | *"Run `hackathon-drive-sync`"* | Mirrors this folder to/from Google Drive (`AI-Hackathon-OS`) as an extra cloud backup. |
 
@@ -46,10 +60,20 @@ Once cloned into `.gemini/config/skills`, every skill works automatically inside
 ## Included Templates
 
 - [`hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md`](hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md) — Gate 0 → Gate 4 execution checklist
+- [`hackathon-kickoff/templates/UI_BRIEF_TEMPLATE.md`](hackathon-kickoff/templates/UI_BRIEF_TEMPLATE.md) — Product-specific UI direction, demo flow, states, and accessibility
+- [`hackathon-kickoff/templates/SECURITY_CHECKLIST_TEMPLATE.md`](hackathon-kickoff/templates/SECURITY_CHECKLIST_TEMPLATE.md) — Practical release checks with evidence and framework references
 - [`hackathon-kickoff/templates/PRD_TEMPLATE.md`](hackathon-kickoff/templates/PRD_TEMPLATE.md) — 1-page Hackathon PRD with P0 & "Do Not Touch" kill list
 - [`hackathon-kickoff/templates/ARCHITECTURE_DIAGRAM.md`](hackathon-kickoff/templates/ARCHITECTURE_DIAGRAM.md) — Mermaid System, Sequence & Sandbox boundary templates
-- [`hackathon-pitch/templates/VIDEO_AUDIO_UPLOAD_CHECKLIST.md`](hackathon-pitch/templates/VIDEO_AUDIO_UPLOAD_CHECKLIST.md) — 3m video + 2m Q&A, mic/headphone setup & T-90m YouTube upload countdown
+- [`hackathon-pitch/templates/VIDEO_AUDIO_UPLOAD_CHECKLIST.md`](hackathon-pitch/templates/VIDEO_AUDIO_UPLOAD_CHECKLIST.md) — Event-aware video, audio, link, and deadline checklist
+- [`hackathon-pitch/templates/THREE_MINUTE_SCRIPT_TEMPLATE.md`](hackathon-pitch/templates/THREE_MINUTE_SCRIPT_TEMPLATE.md) — Timed, natural narration outline with word-count and accuracy guardrails
 - [`hackathon-retro/lessons/RETRO_LOG.md`](hackathon-retro/lessons/RETRO_LOG.md) — Standing rules & post-hackathon continuous improvement log
+
+## Community Examples
+
+Independent projects to explore for inspiration; this toolkit does not copy their code or imply endorsement:
+- [Google Cloud Hackathon Toolkit](https://github.com/GoogleCloudPlatform/hackathon-toolkit) — sample cloud services and deployable demos.
+- [Microsoft Copilot Hackathon](https://github.com/microsoft/CopilotHackathon) — challenge material and examples of security automation such as CodeQL and Dependabot.
+- [Hackathon Starter](https://github.com/sahat/hackathon-starter) — a web-app starter with a broad set of common integrations.
 
 ## License
 

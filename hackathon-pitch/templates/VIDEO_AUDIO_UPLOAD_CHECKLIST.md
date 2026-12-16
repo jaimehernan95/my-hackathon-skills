@@ -1,20 +1,22 @@
 # Hackathon Video, Audio & T-90m Upload Checklist
 
-> **Why teams lose at the finish line:** Raw 4K `.mov` files take 15+ minutes to upload/process, Bluetooth AirPods ruin voice quality, and setting YouTube to `Private` locks judges out. Run this exact checklist before recording.
+> Check the event's actual duration, format, host, and visibility rules first. Use this checklist as a prep guide, not a guarantee about upload times or platform policies.
+
+Draft the narration using [THREE_MINUTE_SCRIPT_TEMPLATE.md](./THREE_MINUTE_SCRIPT_TEMPLATE.md). Reuse the PRD, architecture, and UI brief rather than starting the story from scratch.
 
 ---
 
 ## 1. Pre-Check at Hour 0 (Before the Final-Hour Rush)
-- [ ] **YouTube Channel Verified:** Confirm your YouTube account is verified for uploads >2 minutes and logged in on the browser you will submit from.
-- [ ] **Recorder Installed & Set to `1080p 30fps MP4`:** Use **OBS Studio** or **Loom** set to `1920x1080 @ 30fps MP4` (~50 MB for 3 mins, uploads in <1 min). **Never** upload raw macOS Retina 4K `.mov` files (1 GB+, 15+ min processing).
-- [ ] **Wired Headphones Ready:** Keep wired earbuds/headphones at your desk so you never hit the macOS/Windows Bluetooth 8 kHz muffled mic bug.
+- [ ] **Video host ready:** If using YouTube or another account-based host, confirm the account can upload and share the required video length and visibility.
+- [ ] **Recorder Tested:** Confirm the recording format and file size fit the event's submission rules and available upload time. A short test recording can reveal audio, resolution, and file-size problems early.
+- [ ] **Audio option ready:** Have a working mic/headphone option available; test Bluetooth gear instead of assuming its audio quality.
 
 ---
 
 ## 2. Mic, Headphone & Screen Setup (At T − 90 Minutes)
-- [ ] **Audio Routing Set Cleanly (Zero Echo, Zero Muffled Bluetooth):**
+- [ ] **Audio Routing Set Cleanly:**
   - **Best:** Wired earbuds/headphones or dedicated USB mic.
-  - **If no wired mic:** Set **Output = Headphones (low volume)** and **Input = Laptop Built-in Mic**, with **external speakers 100% muted** so zero room echo bleeds into the mic.
+  - **If using a laptop mic:** Listen for echo and reduce speaker volume or use headphones if needed.
 - [ ] **Mandatory 10-Second Audio Test Clip:** Record 10 seconds speaking at normal pitch energy, listen back in headphones, and confirm:
   - Clear voice volume (not muted, not clipping)
   - Zero fan/AC hum or keyboard banging
@@ -22,12 +24,10 @@
 
 ---
 
-## 3. Recording Format (3m Demo + 2m Live Explanation)
-- [ ] **3-Minute Recorded Demo (`0:00–3:00` strict cap):**
-  - `0:00–0:30` — Pain hook & dollar/time cost (open directly on the problem, no title-slide filler)
-  - `0:30–2:00` — Live 3-step Golden Demo Path at `125%` zoom (show sponsor integration clearly)
-  - `2:00–2:35` — Flash Mermaid architecture diagram (`docs/ARCHITECTURE.md`)
-  - `2:35–3:00` — Quantified ROI & next commercial step
+## 3. Recording Format (Follow the Event's Time Limit)
+- [ ] **Timed narration:** Read the script aloud once with a timer; leave pauses for visible actions and keep within the event's maximum length.
+- [ ] **Golden demo path:** Show the working 2–3 key steps at readable zoom. Explain what is real and what is mocked.
+- [ ] **Clear close:** End with the strongest demonstrated result and a credible next step; do not invent ROI or customer impact.
 - [ ] **Max 3 Takes Rule:** Stop after 3 takes and pick the cleanest one—do not burn upload buffer chasing perfection.
 - [ ] **2-Minute Live Judge Explanation / Q&A:** Keep 3 bullet points ready (`Why existing tools fail`, `Hardest technical trade-off`, `Commercial scale`) + backup local `MP4` open on desktop in case venue Wi-Fi drops.
 
@@ -38,6 +38,6 @@
 |---|---|
 | **T − 90m** | **Code freeze.** Zoom browser `125%`, turn on Do Not Disturb, run **10-second mic check**. |
 | **T − 65m** | Record 3-minute `1080p 30fps MP4` demo (max 3 takes). |
-| **T − 40m** | Start **YouTube upload set to `Unlisted`** (NEVER `Private`!). Copy the permanent YouTube share link immediately while HD finishes processing in the background. *(Keep Loom as 0-second emergency backup.)* |
-| **T − 25m** | **Click Submit on Devpost / DoraHacks early!** You can keep editing fields until `00:00`, whereas submitting 5 seconds late disqualifies you. |
-| **T − 10m** | Open an **Incognito browser window** and test all 4 links: Submission page, YouTube `Unlisted` video (with sound!), live `.onrender.com` demo, and public GitHub repo. |
+| **T − 40m** | Upload to a video host permitted by the event and leave enough time for your connection and processing. |
+| **T − 25m** | Complete the submission early where possible. Check the event platform's rules for post-submit edits and late submissions. |
+| **T − 10m** | Open a signed-out/private browser window and test the submission, video, live demo, and public repository links. |
