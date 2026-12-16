@@ -47,6 +47,24 @@ Constraints (team, budget, APIs):
 Use quick-start mode; reuse these details and don't ask me to repeat them.
 ```
 
+### Plain-Language Start (No Coding Experience Needed)
+
+You can describe your idea in everyday words. You do not need to choose the technology or write the project documents—the assistant will draft those and explain the plan. If you do not know an answer, say **“not sure.”**
+
+Copy and paste this into chat:
+
+```text
+Run hackathon-kickoff.
+I'm new to coding, so use plain English and explain technical words.
+My idea:
+Who I'd like to help:
+When the hackathon ends (date, local time, and time zone):
+What I'd like to show judges:
+I don't know the technical details yet; suggest a simple plan and label any assumptions.
+```
+
+A few terms you may see: **project plan (PRD)** = what we are building; **must-have (P0)** = what needs to work first; **architecture** = a map of how the parts fit together; **mock** = a stand-in if a real service is unavailable. The assistant should summarize these in everyday language rather than expecting you to know them.
+
 The kickoff asks for the event end time and time zone, then gives a deadline schedule (T−3h, T−2h, T−1h, T−15m for an 8-hour event; proportionally scaled for shorter events). Chat cannot send alerts while you are away, so add the listed times to your calendar or timer if you need active notifications.
 
 | Stage | Skill | What to Say in Chat | Output |

@@ -1,6 +1,8 @@
 # Hackathon Pre-Coding & Execution Gate Checklist
 
 > **Golden Rule:** Never write application code until **Gate 0** is 100% checked off. Judges reward a **working, visual, focused 90-second story** over half-finished complex backend plumbing.
+>
+> **New to coding?** That's okay. The assistant should fill in the technical details and explain this checklist in plain language. You can answer “not sure”; you do not need to know how to draw diagrams or choose technologies.
 
 ---
 
