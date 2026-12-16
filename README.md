@@ -40,16 +40,18 @@ Start with what you know; unknown details can be marked `TBD` and filled only if
 ```text
 Run hackathon-kickoff.
 Idea / user / problem:
-Event duration + judging criteria:
+Event duration + start/end date and local time + time zone + judging criteria:
 Stack or sponsor tools (if known):
 The demo outcome I want:
 Constraints (team, budget, APIs):
 Use quick-start mode; reuse these details and don't ask me to repeat them.
 ```
 
+The kickoff asks for the event end time and time zone, then gives a deadline schedule (T−3h, T−2h, T−1h, T−15m for an 8-hour event; proportionally scaled for shorter events). Chat cannot send alerts while you are away, so add the listed times to your calendar or timer if you need active notifications.
+
 | Stage | Skill | What to Say in Chat | Output |
 |---|---|---|---|
-| **0 · Pre-Code Gate** | [`hackathon-kickoff`](hackathon-kickoff/SKILL.md) | *"Run `hackathon-kickoff` for [idea]"* | Reuses known facts, targets a 3-minute intake, then drafts PRD, architecture, UI, and security checklists before coding. |
+| **0 · Pre-Code Gate** | [`hackathon-kickoff`](hackathon-kickoff/SKILL.md) | *"Run `hackathon-kickoff` for [idea]"* | Reuses known facts, targets a 3-minute intake, then drafts PRD, architecture, UI, and security checklists before coding, with an event deadline reminder schedule. |
 | **1 · First Push** | [`github-launch`](github-launch/SKILL.md) | *"Run `github-launch`"* | Secret and security review, product-fit UI check, open-source launch docs, and CI guidance. |
 | **2 · Demo & Devpost** | [`hackathon-pitch`](hackathon-pitch/SKILL.md) | *"Run `hackathon-pitch`"* | Natural, timed 3-minute demo script built from project facts + copy-paste submission + recording/link checks. |
 | **3 · Improve Process** | [`hackathon-retro`](hackathon-retro/SKILL.md) | *"Run `hackathon-retro`"* | 3-minute debrief after judging that updates `RETRO_LOG.md` and [`PRE_CODE_CHECKLIST.md`](hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md) for the next hackathon. |

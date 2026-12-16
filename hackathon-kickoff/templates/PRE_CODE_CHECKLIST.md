@@ -8,10 +8,12 @@
 - [ ] **Rubric Read:** Listed exact judging criteria & weights (e.g., Technical 30%, Impact 30%, UX/Demo 20%, Innovation 20%).
 - [ ] **Sponsor Prize Mapped:** Picked 1–2 high-fit sponsor tracks where competition is smaller.
 - [ ] **10-Word Hook Written:** Any non-expert understands what it does in one breath.
-- [ ] **`docs/PRD.md` Completed:**Scope cut by 50%—only **3 P0 features** max that directly appear on screen during the demo.
+- [ ] **`docs/PRD.md` Completed:** Scope cut by 50%—only **3 P0 features** max that directly appear on screen during the demo.
 - [ ] **`docs/ARCHITECTURE.md` Drawn:** Mermaid system diagram + Golden Demo sequence diagram + "Real vs. Mocked" fallback table complete.
 - [ ] **`docs/UI.md` Drafted:** Primary user, golden-path screen, visual direction, key states, and accessibility needs are clear; styling fits the product rather than a blanket aesthetic rule.
 - [ ] **`docs/SECURITY_CHECKLIST.md` Tailored:** Identify sensitive data, public endpoints, auth/authorization, database policies, AI/tool risks, and the highest-impact abuse path.
+- [ ] **Event Clock Set:** Recorded the event's end date/time and time zone, and distinguished the submission cutoff if different.
+- [ ] **Deadline Reminders Planned:** Calculated T−3h, T−2h, T−1h, and T−15m checkpoints (scaled for shorter events); added them to a calendar/timer if needed. Do not assume chat can send notifications while inactive.
 - [ ] **Zero-Key / Offline Fallback Planned:** Decided how the demo still runs if Wi-Fi, K8s, or an LLM API goes down during judging (`DEMO_SANDBOX=true` / seeded realistic data).
 - [ ] **Repo & `.gitignore` Initialized:** `.env` ignored from commit #1, `.env.example` created.
 - [ ] **Video & Mic Gear Pre-Checked (Don't Wait Until Hour 23):** Verified YouTube upload access, recorder set to `1080p 30fps MP4` (not 4K `.mov`), and wired headphones (or Output=Headphones / Input=Built-in Mic) ready.
