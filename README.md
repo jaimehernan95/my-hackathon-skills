@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-zinc.svg)](LICENSE)
 
-Portable global skills pack for **Google Antigravity** (`~/.gemini/config/skills/`). Enforces a structured **Pre-Code PRD & Architecture Gate**, **Production Open-Source Launch**, **3-Minute Demo Pitch**, and **Post-Hackathon Retro Loop** across any Windows PC or Mac.
+A reusable hackathon-planning toolkit for **Google Antigravity**, Claude, GitHub Copilot, and other AI assistants that can read its files. It helps teams plan a focused demo, prepare project notes, launch, pitch, and learn from each event. It does not automatically connect to every assistant; see [START_HERE.md](START_HERE.md) for a copy-paste prompt and access options.
 
 ---
 
@@ -31,7 +31,7 @@ git -C ~/.gemini/config/skills pull
 
 ## The 5-Stage Hackathon Pipeline
 
-Once cloned into `.gemini/config/skills`, every skill works automatically inside **any** project folder:
+Once cloned into `.gemini/config/skills`, every skill works automatically inside **any** project folder in Google Antigravity. For Claude, Copilot, or another assistant, make sure it can access the toolkit files and use the prompt in [START_HERE.md](START_HERE.md); do not assume it has read a GitHub link automatically.
 
 ### Fast Kickoff Input
 
@@ -79,6 +79,7 @@ The kickoff asks for the event end time and time zone, then gives a deadline sch
 
 ## Included Templates
 
+- [`START_HERE.md`](START_HERE.md) — Copy-paste instructions for Claude, Copilot, or other assistants
 - [`hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md`](hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md) — Gate 0 → Gate 4 execution checklist
 - [`hackathon-kickoff/templates/UI_BRIEF_TEMPLATE.md`](hackathon-kickoff/templates/UI_BRIEF_TEMPLATE.md) — Product-specific UI direction, demo flow, states, and accessibility
 - [`hackathon-kickoff/templates/SECURITY_CHECKLIST_TEMPLATE.md`](hackathon-kickoff/templates/SECURITY_CHECKLIST_TEMPLATE.md) — Practical release checks with evidence and framework references
