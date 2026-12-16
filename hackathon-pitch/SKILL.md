@@ -1,31 +1,34 @@
 ---
 name: hackathon-pitch
 description: >-
-  Generates a judge-winning 3-minute demo video script, 2-minute live Q&A/architecture
-  explanation, Devpost/DoraHacks submission text, and the T-Minus-90-Minute Audio,
-  Video & YouTube Upload Countdown so submissions never miss the deadline. Use in
-  the final stretch of a hackathon.
+  Creates a natural, evidence-based demo script within the event's time limit,
+  judge Q&A notes, submission text, and a recording checklist. Reuses existing
+  project artifacts and verifies platform requirements instead of assuming them.
+  Use when preparing a hackathon demo or submission.
 ---
 
 # Hackathon Pitch, Video Recording & Submission Runbook
 
-Read `docs/PRD.md`, `docs/ARCHITECTURE.md`, and `README.md`, and always walk the user through [VIDEO_AUDIO_UPLOAD_CHECKLIST.md](./templates/VIDEO_AUDIO_UPLOAD_CHECKLIST.md) alongside all four deliverables below.
+Read available project artifacts (`docs/PRD.md`, `docs/ARCHITECTURE.md`, `docs/UI.md`, `docs/SECURITY_CHECKLIST.md`, and `README.md`) plus the working demo when available. Reuse these facts; do not repeat kickoff questions. Ask only for a missing fact that materially changes the script or submission. Provide a ready-to-rehearse script and, when working in the project repository, save it as `docs/VIDEO_SCRIPT.md`. Walk the user through [VIDEO_AUDIO_UPLOAD_CHECKLIST.md](./templates/VIDEO_AUDIO_UPLOAD_CHECKLIST.md).
 
 ---
 
-## 1. Timed 3-Minute Demo Video Script + 2-Minute Live Technical Explanation
+## 1. Natural, Timed 3-Minute Demo Video Script + 2-Minute Live Technical Explanation
 
 ### Part A: 3-Minute Demo Video (Screen Share — Show, Never Slides-Only)
-- **0:00–0:30 — Visceral Hook & Quantified Pain:** Open directly on the problem (*"At 2 AM when an AI agent or service breaks..."*) + dollar/hour impact. Zero intro slides or throat-clearing.
-- **0:30–2:00 — Live Golden Demo (Browser at 125% Zoom):** Step-by-step walkthrough of the 3-step Golden Demo Path, calling out the "Magic Moment" and visible sponsor SDK/API action.
-- **2:00–2:35 — Under the Hood (Architecture Diagram):** Flash the Mermaid architecture diagram for 25–30 seconds to prove real engineering depth beyond a thin wrapper.
-- **2:35–3:00 — ROI & Commercial Vision:** Close with quantified impact (\$/mo saved, latency cut) and next milestone.
+Use [THREE_MINUTE_SCRIPT_TEMPLATE.md](./templates/THREE_MINUTE_SCRIPT_TEMPLATE.md). Generate a timed, speakable script from the project artifacts and working demo:
+- Target **300–360 spoken words**, hard cap **390**, leaving room for screen actions and pauses. The finished recording must not exceed 3:00.
+- Open on the user and a real problem, then show the golden path. Explain the real technical differentiator and close on a demonstrated outcome.
+- Use plain conversational language, short sentences, and natural transitions. Avoid generic hype, invented metrics, fake customer claims, and unsupported ROI.
+- Mention sponsor technology only if it is actually integrated and visible. Label mocked or simulated behavior accurately.
+- Use architecture only if it helps explain a real design decision; do not require a diagram detour.
+- Add timestamps and concise on-screen cues so the speaker knows what to click while talking. Provide a word count and recommend one timed read-through.
 
 ### Part B: 2-Minute Live Judge Explanation / Q&A Prep
-Prepare 3 crisp talking points (40 seconds each) + top 3 likely judge questions & 2-sentence answers:
+Prepare 3 crisp talking points (about 30 seconds each) + top 3 likely judge questions & concise, evidence-based answers:
 1. **Why existing tools fail** (the gap you discovered).
 2. **Hardest technical decision** you solved under time pressure.
-3. **How it scales commercially** after the hackathon.
+3. **What comes next:** the next technical milestone, deployment step, or path to broader use.
 
 ---
 
@@ -33,30 +36,28 @@ Prepare 3 crisp talking points (40 seconds each) + top 3 likely judge questions 
 Generate ready-to-paste sections:
 - **Inspiration**
 - **What it does**
-- **How we built it** *(explicitly naming sponsor SDKs/tools for prize track eligibility)*
+- **How we built it** *(name sponsor SDKs/tools only if actually used; describe what they do in the project)*
 - **Challenges we ran into**
 - **Accomplishments that we're proud of**
 - **What's next**
 
 ---
 
-## 3. Mic, Headphone & Screen Recording Setup (Zero Bad Audio)
-Enforce these 5 checks **before** recording Take 1:
-1. **Avoid the Bluetooth AirPods Mic Trap on macOS:** Using Bluetooth earbuds for *both* output and mic drops macOS into muffled 8 kHz phone mode. Instead:
-   - Use **wired headphones/earbuds** or a **USB mic**, **OR**
-   - Set **Output = Headphones (low volume)** and **Input = MacBook Built-in Mic** (with external speakers **100% muted** so zero echo bleeds into the mic).
-2. **Mandatory 10-Second Audio Test Clip:** Record 10 seconds speaking at normal pitch energy, play it back in headphones, and verify clear voice, zero fan/AC hum, and no clipping before recording the full 3 minutes.
-3. **Record in `1080p 30fps MP4` (Never Raw 4K `.mov`):** A 3-minute `1080p 30fps` MP4 (OBS / Loom / compressed screen capture) is ~50 MB and uploads + processes on YouTube in ~2 minutes; raw 4K Retina `.mov` files are 1 GB+ and take 15–20 minutes!
-4. **Browser Zoom `125%–140%` + Do Not Disturb ON:** Judges watch embedded players on small laptop screens—zoom the UI so every metric is legible, and turn on macOS Focus / Windows Do Not Disturb so no Slack/email popups appear.
-5. **Hosting Choice:**
-   - **YouTube (`Unlisted` — NEVER `Private`!):** Universal standard accepted by Devpost, DoraHacks, Lablab, and TAIKAI. Always test the link in an **Incognito window** to confirm it isn't set to `Private`.
-   - **Loom (0-Second Instant Backup):** Keep Loom ready as an emergency 0-wait fallback if allowed by the platform rules.
+## 3. Mic, Headphone & Screen Recording Setup
+Complete these checks before recording Take 1:
+1. **Choose a clear audio route:** Prefer wired headphones or a dedicated mic when available. Bluetooth quality varies by device and operating system; test the actual setup rather than assuming it will work.
+   - If using a laptop mic, listen back for echo and background noise; mute speakers or use headphones as needed.
+2. **Short audio test:** Record and play back a short sample. Check voice level, clipping, echo, and background noise.
+3. **Recording format:** Follow the event's duration, resolution, file type, and size limits. Use a short test recording to estimate file size and upload time.
+4. **Screen setup:** Choose a zoom level that keeps important text readable in the final video; enable Do Not Disturb and close irrelevant tabs.
+5. **Hosting choice:** Use a video host accepted by the event. Verify access from a signed-out or private browser session and keep a local backup.
 
 ---
 
-## 4. The T-Minus-90-Minute Submission Countdown (Beat the 15-Min Upload Delay)
-- **T - 90m:** Feature freeze. Turn on Do Not Disturb, zoom UI to `125%`, run the **10-second mic check**.
-- **T - 65m:** Record the 3-minute demo (`1080p 30fps`). Cap at **3 takes max**—do not chase perfection; a confident natural take beats a rushed last-minute upload.
-- **T - 40m:** Start **YouTube `Unlisted` upload** immediately. Copy the YouTube share URL right away (YouTube issues the permanent URL as soon as upload begins while HD finishes processing in the background).
-- **T - 25m:** Paste YouTube URL, GitHub URL, live `.onrender.com` URL, and Devpost text, and **submit early** (Devpost allows editing after initial submit until `00:00`, whereas submitting 5 seconds late locks you out!).
-- **T - 10m:** Open your submitted Devpost page, GitHub repo, live demo URL, and YouTube link in an **Incognito browser window** to verify every single link works publicly.
+## 4. Adaptable Submission Countdown
+Use the event deadline and platform rules to set these milestones; the times below are a planning example, not a guarantee:
+- **T - 90m:** Freeze scope, confirm recording requirements, and run the audio/screen check.
+- **T - 65m:** Record the demo. Cap at **3 takes max**; prioritize clarity and a working path.
+- **T - 40m:** Upload to the event-approved host, allowing buffer for your connection and any processing.
+- **T - 25m:** Complete the submission and verify whether edits are allowed after submitting; aim to submit before the deadline.
+- **T - 10m:** Test the submission, video, source repository, and live demo links in a signed-out/private browser where possible.
