@@ -3,6 +3,18 @@
 **Hackathon:** [Event Name & Duration]  
 **Target Tracks / Sponsor Prizes:** [Main Track + 1–2 Sponsor Tracks]
 
+## Score Plan (Use the Published Event Rubric)
+
+For the MongoDB Build Lab rubric, the first three rows are **85 idea points** and the last two are **15 build points**. This is an evidence plan, not a predicted or guaranteed judge score. Adapt or remove rows when the event publishes a different rubric.
+
+| Criterion | Max points | Product/demo evidence |
+|---|---:|---|
+| MongoDB Atlas + technical ambition | 40 | [Atlas capabilities used, why they matter, and where they are demonstrated] |
+| Impact + utility | 25 | [Specific audience, evidenced problem, and useful outcome] |
+| Creativity + originality | 20 | [Distinctive full prompt, concept, and defining interaction; official similarity data is unavailable if historical prompts are private] |
+| Observed harness challenge | 5 | [Real app-attributable validation failures and recovery, if any; never manufacture failures] |
+| Verified implementation | 10 | [Deployed end-to-end flow and reliability checks] |
+
 ---
 
 ## 1. The 10-Word Hook

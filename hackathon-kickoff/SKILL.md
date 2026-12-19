@@ -29,6 +29,15 @@ When the user is still choosing an idea, give **five distinct ideas**. For each,
 
 Use the exact submission limits and deadline when comparing ideas. Do not write a final submission prompt until the user picks an idea. After they choose, draft one prompt for the required template, count its characters using the event's counting convention if specified, and keep it within the limit. If the counting convention is unknown, state the convention used.
 
+When the user supplies the MongoDB Build Lab rubric, use its 100-point breakdown:
+- **40 — MongoDB Atlas + technical ambition:** show which Atlas capabilities are actually used, why they are needed, and where judges can see them working.
+- **25 — Impact + utility:** connect a specific audience and meaningful problem to a clear, useful outcome; label estimates and do not invent impact data.
+- **20 — Creativity + originality:** make the full prompt, concise concept, and defining interaction distinctive. Historical comparison prompts are private, so do not claim to calculate the official cosine-similarity result; give only a qualitative originality assessment.
+- **5 — Observed harness challenge:** this depends on real app-attributable validation failures and recovery. Never introduce failures to chase points; build a safe, observable validation and recovery path.
+- **10 — Verified implementation:** reserve time to verify the deployed app's complete, clear, reliable main flow.
+
+The first three criteria make up **85 idea points**; the last two make up **15 build points**. For each idea, map the 85 points to concrete product and demo evidence. In the PRD, keep an evidence plan for all five criteria. Do not present an internal estimate as an official score or guarantee that judges will award points.
+
 ## Step 3: Fast Scoping (Target: 3 Minutes)
 Reuse information already in the conversation and ask only for missing decisions. If the user asks for a quick start, draft the artifacts from the information available, label assumptions, and ask only a question that blocks a safe or useful plan. Do not repeat questions answered in the chat or repository. When key facts are missing, gather them in one compact intake:
 1. **Hackathon Duration & Theme** (e.g., 24h vs 48h vs 1-week; AI Agents, Cloud, FinTech, etc.).

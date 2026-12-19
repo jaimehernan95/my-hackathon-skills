@@ -41,6 +41,20 @@ Paste the official contest rules, judging rubric and weights, submission/templat
 
 The assistant should compare the ideas against the judging criteria and constraints, explain the trade-offs, and wait for you to choose one. **Only then** should it write and count the final prompt against the actual character limit. Here, *record* means the key data or artifact the app works on, *decision* means the useful outcome it produces, and *signature* means the evidence, trace, or proof that makes the outcome trustworthy.
 
+### Build Lab Scoring (When This Rubric Applies)
+
+Use the event's published rubric as a 100-point evidence map, not as a promised score:
+
+| Area | Points | What to plan and prove |
+|---|---:|---|
+| MongoDB Atlas + technical ambition | 40 | Make Atlas capabilities essential to the product; identify the data model, capability used, and a visible demo proof. Avoid name-dropping a service that the app does not use. |
+| Impact + utility | 25 | Name a specific audience, establish a meaningful problem, and show a useful outcome with evidence rather than invented impact numbers. |
+| Creativity + originality | 20 | Differentiate the full prompt, concise concept, and defining interaction. The event's comparison prompts are private, so do not claim to calculate its official cosine-similarity score; assess distinctiveness qualitatively. |
+| Observed harness challenge | 5 | This is based on real app-attributable validation failures and recovery. Do not manufacture failures to chase points; build and record a reliable validation-and-recovery path. |
+| Verified implementation | 10 | Verify the deployed app completes its main flow clearly and reliably. |
+
+The idea contributes **85 points** (40 + 25 + 20); the observed build contributes **15 points**. At kickoff, map each idea to the 85-point criteria, then plan the implementation evidence for the remaining 15. Treat any internal estimate as a planning aid, not an official judge score.
+
 ### Optional Prompt-Design Resource
 
 [MongoDB Build Lab — Learn](https://www.mongodb-build-lab.com/learn) is an optional learning resource to explore while shaping an idea. Treat it as reference material, not as a verified prompt scanner or judge; check the site itself for the features it currently provides.
@@ -56,6 +70,7 @@ Judging criteria and weights:
 Required submission/template and character limits:
 Deadline and timezone:
 Sponsor tools or tracks:
+If the Build Lab rubric applies, assess the 85 idea points (40 MongoDB + technical ambition, 25 impact + utility, 20 creativity + originality) separately from the 15 build points (5 observed harness challenge, 10 verified implementation). Map claims to evidence; do not invent official scores or private similarity results.
 Ask me for five ideas before drafting a final prompt. For each idea, name the user, record, decision, and signature; score its fit to the judging criteria. Wait for me to choose before writing a prompt, then keep it under the stated limit.
 ```
 
