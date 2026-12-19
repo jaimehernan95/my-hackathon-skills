@@ -5,15 +5,12 @@
 
 ## Score Plan (Use the Published Event Rubric)
 
-For the MongoDB Build Lab rubric, the first three rows are **85 idea points** and the last two are **15 build points**. This is an evidence plan, not a predicted or guaranteed judge score. Adapt or remove rows when the event publishes a different rubric.
+Copy the event's exact criteria and maximum points below; rubrics vary. Record evidence and gaps, then use a **0–4 internal readiness rating** (0 missing/contradicted, 1 claim only, 2 plausible/partial, 3 supported by a working test/source/demo, 4 direct and repeatable evidence). For planning only, estimate contribution as `max points × readiness / 4`. This estimate is not an official judge score. Do not assume a 100-point total or separate idea/build totals unless the event does.
 
-| Criterion | Max points | Product/demo evidence |
-|---|---:|---|
-| MongoDB Atlas + technical ambition | 40 | [Atlas capabilities used, why they matter, and where they are demonstrated] |
-| Impact + utility | 25 | [Specific audience, evidenced problem, and useful outcome] |
-| Creativity + originality | 20 | [Distinctive full prompt, concept, and defining interaction; official similarity data is unavailable if historical prompts are private] |
-| Observed harness challenge | 5 | [Real app-attributable validation failures and recovery, if any; never manufacture failures] |
-| Verified implementation | 10 | [Deployed end-to-end flow and reliability checks] |
+| Official criterion | Max points | Evidence | Biggest gap | Readiness (0–4) | Planning estimate |
+|---|---:|---|---|---:|---:|
+| [Copy exact criterion] | [Max] | [What proves it] | [What is missing] | [0–4] | [Max × readiness / 4] |
+| [Copy exact criterion] | [Max] | [What proves it] | [What is missing] | [0–4] | [Max × readiness / 4] |
 
 ---
 

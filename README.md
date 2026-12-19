@@ -41,19 +41,21 @@ Paste the official contest rules, judging rubric and weights, submission/templat
 
 The assistant should compare the ideas against the judging criteria and constraints, explain the trade-offs, and wait for you to choose one. **Only then** should it write and count the final prompt against the actual character limit. Here, *record* means the key data or artifact the app works on, *decision* means the useful outcome it produces, and *signature* means the evidence, trace, or proof that makes the outcome trustworthy.
 
-### Build Lab Scoring (When This Rubric Applies)
+### Quantify Readiness for Any Hackathon
 
-Use the event's published rubric as a 100-point evidence map, not as a promised score:
+Use the event's own scoring table; do not assume every hackathon uses the same criteria, weights, or a 100-point total. For each idea, preserve each criterion's official maximum and record the evidence, the gap, and an internal readiness rating:
 
-| Area | Points | What to plan and prove |
-|---|---:|---|
-| MongoDB Atlas + technical ambition | 40 | Make Atlas capabilities essential to the product; identify the data model, capability used, and a visible demo proof. Avoid name-dropping a service that the app does not use. |
-| Impact + utility | 25 | Name a specific audience, establish a meaningful problem, and show a useful outcome with evidence rather than invented impact numbers. |
-| Creativity + originality | 20 | Differentiate the full prompt, concise concept, and defining interaction. The event's comparison prompts are private, so do not claim to calculate its official cosine-similarity score; assess distinctiveness qualitatively. |
-| Observed harness challenge | 5 | This is based on real app-attributable validation failures and recovery. Do not manufacture failures to chase points; build and record a reliable validation-and-recovery path. |
-| Verified implementation | 10 | Verify the deployed app completes its main flow clearly and reliably. |
+| Readiness | Evidence standard |
+|---|---|---|
+| 0 / 4 | Missing, contradicted, or out of bounds |
+| 1 / 4 | Claim only; no supporting evidence |
+| 2 / 4 | Plausible plan or partial evidence, not yet demonstrated |
+| 3 / 4 | Supported by a working test, source, or demo artifact |
+| 4 / 4 | Direct, repeatable evidence clearly satisfies the criterion |
 
-The idea contributes **85 points** (40 + 25 + 20); the observed build contributes **15 points**. At kickoff, map each idea to the 85-point criteria, then plan the implementation evidence for the remaining 15. Treat any internal estimate as a planning aid, not an official judge score.
+For planning only, estimate a criterion's contribution as `official maximum × readiness / 4`, then total the contributions and list the highest-impact gaps. This is a transparent internal estimate, not the judges' formula or a promised score. Score an idea against idea-stage criteria before building, and add implementation criteria as the app is built; keep that distinction only when the event rubric supports it.
+
+**Example: MongoDB Build Lab.** Its supplied rubric assigns 40 points to MongoDB Atlas + technical ambition, 25 to impact + utility, 20 to creativity + originality, 5 to observed harness challenge, and 10 to verified implementation. The idea accounts for 85 points and the build for 15. Use those weights only for that event. Since historical comparison prompts are private, do not claim to calculate its official cosine-similarity score.
 
 ### Optional Prompt-Design Resource
 
@@ -70,7 +72,7 @@ Judging criteria and weights:
 Required submission/template and character limits:
 Deadline and timezone:
 Sponsor tools or tracks:
-If the Build Lab rubric applies, assess the 85 idea points (40 MongoDB + technical ambition, 25 impact + utility, 20 creativity + originality) separately from the 15 build points (5 observed harness challenge, 10 verified implementation). Map claims to evidence; do not invent official scores or private similarity results.
+Use only the official rubric and weights I provide. For each idea, map every relevant criterion to evidence and a gap, then give a clearly labeled internal readiness estimate; separate idea-stage and implementation criteria only if the rubric does. Never claim the estimate is an official score.
 Ask me for five ideas before drafting a final prompt. For each idea, name the user, record, decision, and signature; score its fit to the judging criteria. Wait for me to choose before writing a prompt, then keep it under the stated limit.
 ```
 

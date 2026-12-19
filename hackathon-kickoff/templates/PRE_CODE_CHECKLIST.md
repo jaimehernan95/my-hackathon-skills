@@ -7,8 +7,8 @@
 ## Gate 0: Pre-Coding Lock (First 45–60 Minutes — DO NOT SKIP)
 - [ ] **Rubric & Submission Read:** Recorded the official judging criteria and weights, required submission/template and character limits, deadline and timezone; mapped each criterion to visible demo evidence without inventing scores.
 - [ ] **Idea Chosen Against Rubric:** Compared five distinct ideas by user, record, decision, and signature; selected one based on rubric fit, feasibility, and a clear demo outcome before drafting the submission prompt.
-- [ ] **Build Lab Evidence Map (if applicable):** Planned evidence for 40 Atlas + technical ambition, 25 impact + utility, and 20 creativity + originality points; noted that private historical prompts prevent calculating the official similarity score.
-- [ ] **Build-Score Plan (if applicable):** Reserved evidence and time for 5 observed harness-challenge points and 10 verified-implementation points; never induce validation failures to chase points.
+- [ ] **Rubric Evidence Scorecard:** For every official criterion, recorded its maximum, evidence, biggest gap, and internal 0–4 readiness rating; calculated planning estimates only with the published weights and marked them as non-official.
+- [ ] **Build Evidence Plan:** Identified how the deployed app will prove each implementation criterion; do not assume a separate build score or manufacture failures to chase points.
 - [ ] **Prompt Within Limit:** Drafted the final prompt only after choosing the idea and checked its character count against the event's stated limit and counting convention.
 - [ ] **Sponsor Prize Mapped:** Picked 1–2 high-fit sponsor tracks where competition is smaller.
 - [ ] **10-Word Hook Written:** Any non-expert understands what it does in one breath.
