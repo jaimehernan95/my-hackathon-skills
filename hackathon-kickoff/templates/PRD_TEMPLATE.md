@@ -3,6 +3,15 @@
 **Hackathon:** [Event Name & Duration]  
 **Target Tracks / Sponsor Prizes:** [Main Track + 1–2 Sponsor Tracks]
 
+## Score Plan (Use the Published Event Rubric)
+
+Copy the event's exact criteria and maximum points below; rubrics vary. Record evidence and gaps, then use a **0–4 internal readiness rating** (0 missing/contradicted, 1 claim only, 2 plausible/partial, 3 supported by a working test/source/demo, 4 direct and repeatable evidence). For planning only, estimate contribution as `max points × readiness / 4`. This estimate is not an official judge score. Do not assume a 100-point total or separate idea/build totals unless the event does.
+
+| Official criterion | Max points | Evidence | Biggest gap | Readiness (0–4) | Planning estimate |
+|---|---:|---|---|---:|---:|
+| [Copy exact criterion] | [Max] | [What proves it] | [What is missing] | [0–4] | [Max × readiness / 4] |
+| [Copy exact criterion] | [Max] | [What proves it] | [What is missing] | [0–4] | [Max × readiness / 4] |
+
 ---
 
 ## 1. The 10-Word Hook
