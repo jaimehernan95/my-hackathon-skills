@@ -33,7 +33,14 @@ Draft the narration using [THREE_MINUTE_SCRIPT_TEMPLATE.md](./THREE_MINUTE_SCRIP
 
 ---
 
-## 4. T-Minus-90-Minute Submission Countdown
+## 4. Quick Mac Recording and YouTube Upload
+- [ ] **QuickTime Player (fastest start):** Use **File → New Screen Recording**, choose the microphone in the recording options, then save the recording. QuickTime saves a video file you can upload directly; check the event's file-format rules because the saved file may be `.mov`.
+- [ ] **OBS Studio (more control):** Use OBS for free local recording with more control over capture and output settings. Do a short test first and confirm its format matches the event requirements.
+- [ ] **Loom (link-first sharing):** Use Loom when you want a shareable recording link. Check its current free-plan recording and download options before relying on it.
+- [ ] **Upload and share:** In YouTube Studio, upload the saved video file; YouTube creates the video link after upload and processing. You do not need an existing YouTube video link to upload your own recording.
+- [ ] **Good audio:** Prefer wired headphones or a dedicated mic when available. Record a short sample and listen back for echo, clipping, and background noise.
+
+## 5. T-Minus-90-Minute Submission Countdown
 | Clock | Action |
 |---|---|
 | **T − 90m** | **Code freeze.** Zoom browser `125%`, turn on Do Not Disturb, run **10-second mic check**. |
