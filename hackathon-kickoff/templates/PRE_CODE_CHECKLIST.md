@@ -5,7 +5,9 @@
 ---
 
 ## Gate 0: Pre-Coding Lock (First 45–60 Minutes — DO NOT SKIP)
-- [ ] **Rubric Read:** Listed exact judging criteria & weights (e.g., Technical 30%, Impact 30%, UX/Demo 20%, Innovation 20%).
+- [ ] **Rubric & Submission Read:** Recorded the official judging criteria and weights, required submission/template and character limits, deadline and timezone; mapped each criterion to visible demo evidence without inventing scores.
+- [ ] **Idea Chosen Against Rubric:** Compared five distinct ideas by user, record, decision, and signature; selected one based on rubric fit, feasibility, and a clear demo outcome before drafting the submission prompt.
+- [ ] **Prompt Within Limit:** Drafted the final prompt only after choosing the idea and checked its character count against the event's stated limit and counting convention.
 - [ ] **Sponsor Prize Mapped:** Picked 1–2 high-fit sponsor tracks where competition is smaller.
 - [ ] **10-Word Hook Written:** Any non-expert understands what it does in one breath.
 - [ ] **`docs/PRD.md` Completed:**Scope cut by 50%—only **3 P0 features** max that directly appear on screen during the demo.

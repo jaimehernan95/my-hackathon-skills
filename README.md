@@ -33,18 +33,30 @@ git -C ~/.gemini/config/skills pull
 
 Once cloned into `.gemini/config/skills`, every skill works automatically inside **any** project folder:
 
+### How to Ask Me
+
+Paste the official contest rules, judging rubric and weights, submission/template limits, and deadline. Then use this instruction:
+
+> Give me five ideas. For each one, name the user, the record, the decision, and the signature. Wait for me to choose one, then write one prompt under the character limit.
+
+The assistant should compare the ideas against the judging criteria and constraints, explain the trade-offs, and wait for you to choose one. **Only then** should it write and count the final prompt against the actual character limit. Here, *record* means the key data or artifact the app works on, *decision* means the useful outcome it produces, and *signature* means the evidence, trace, or proof that makes the outcome trustworthy.
+
+### Optional Prompt-Design Resource
+
+[MongoDB Build Lab — Learn](https://www.mongodb-build-lab.com/learn) is an optional learning resource to explore while shaping an idea. Treat it as reference material, not as a verified prompt scanner or judge; check the site itself for the features it currently provides.
+
 ### Fast Kickoff Input
 
 Start with what you know; unknown details can be marked `TBD` and filled only if they change the plan:
 
 ```text
 Run hackathon-kickoff.
-Idea / user / problem:
-Event duration + judging criteria:
-Stack or sponsor tools (if known):
-The demo outcome I want:
-Constraints (team, budget, APIs):
-Use quick-start mode; reuse these details and don't ask me to repeat them.
+Contest rules:
+Judging criteria and weights:
+Required submission/template and character limits:
+Deadline and timezone:
+Sponsor tools or tracks:
+Ask me for five ideas before drafting a final prompt. For each idea, name the user, record, decision, and signature; score its fit to the judging criteria. Wait for me to choose before writing a prompt, then keep it under the stated limit.
 ```
 
 | Stage | Skill | What to Say in Chat | Output |
