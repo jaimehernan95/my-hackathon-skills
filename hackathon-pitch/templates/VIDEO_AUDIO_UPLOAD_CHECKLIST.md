@@ -21,6 +21,7 @@ Draft the narration using [THREE_MINUTE_SCRIPT_TEMPLATE.md](./THREE_MINUTE_SCRIP
   - Clear voice volume (not muted, not clipping)
   - Zero fan/AC hum or keyboard banging
 - [ ] **Screen Readability:** Browser zoomed to **`125%–140%`**, unnecessary tabs closed, bookmarks bar hidden, **Do Not Disturb / Focus Mode ON**.
+- [ ] **10-second scrub test:** Product is on screen immediately. Skip login, signup, and live form typing. Use realistic seeded data.
 
 ---
 

@@ -1,41 +1,48 @@
 ---
 name: github-launch
 description: >-
-  Prepares any repository for its first production-grade GitHub push and public
-  cloud demo. Use this skill whenever the user asks to launch, polish, open-source,
-  or push a new project to GitHub for the first time.
+  Prepares any repository for its first public GitHub push and demo. Writes a
+  product-first README, SECURITY.md with private vulnerability reporting,
+  CONTRIBUTING.md, CHANGELOG.md, CI, and a secret scan. Use when launching,
+  polishing, open-sourcing, or pushing a hackathon project to GitHub.
 ---
 
 # GitHub Launch & Open-Source Readiness Runbook
 
-Follow all steps in order before pushing a repository to GitHub for the first time.
+Follow these steps before the first public push. Use Cubelyze-style packaging:
+short README, working product visual, honest limitations, and a private security
+report path.
 
 ## 1. Secret Audit & Safe `.gitignore`
 1. Run `git status -s` and inspect untracked/modified files.
 2. Ensure `.gitignore` excludes `.env`, `.env.*` (with `!.env.example`), credentials, kubeconfigs, tokens, `.venv/`, `node_modules/`, build caches (`__pycache__/`, `dist/`), `*.log`, `.DS_Store`, `.idea/`, and `.vscode/`.
-3. Provide a safe `.env.example` and ensure the app runs out-of-the-box with **zero paid API keys** (mock/demo fallback).
-4. Run an available secret scanner (for example Gitleaks or GitHub Secret Scanning) and inspect staged changes for secrets before committing. If a secret was committed, rotate/revoke it; deleting the line is not enough.
+3. Provide a safe `.env.example` and ensure the app runs with **zero paid API keys** when a demo fallback exists.
+4. Run an available secret scanner and inspect staged changes. If a secret was committed, rotate/revoke it; deleting the line is not enough.
 
 ## 2. UI Audit (When Project Has a UI)
-1. Follow `docs/UI.md` when present. Check that the visual system is coherent and supports the product's user and golden demo path; do not impose a palette or ban a style without a product reason.
+1. Follow `docs/UI.md` when present. Keep the visual system coherent with the golden demo path.
 2. Verify the primary flow at desktop and mobile demo sizes, with readable contrast, keyboard focus, and clear loading, empty, success, and error states.
 
-## 3. High-Conversion `README.md`
-1. **Top Badges:** `License: MIT`, `PRs Welcome`, `CI` status badge, and `Deploy to Render` (if web service).
-2. **Animated Hero Visual:** Create and embed a retina-sharp CSS-animated SVG (`docs/assets/demo.svg`, validated via XML parser, zero `<script>` or `<foreignObject>`) or GIF right below the badges showing the core workflow in 10 seconds.
-3. **30-Second Quickstart:** Single copy-paste `git clone` + setup + run snippet requiring no paid keys.
-4. **Architecture & Directory Tree:** Concise system diagram/table and folder layout.
+## 3. Product-first `README.md`
+Use [templates/README_OUTLINE.md](./templates/README_OUTLINE.md).
+1. One-sentence product promise, then a GIF or screenshot of the working flow.
+2. Short capability list, demo links, copy-paste run steps, and a 3-step use path.
+3. Honest **Limitations** section.
+4. Link to `SECURITY.md`. Do not bury install under a long architecture essay.
 
-## 4. Zero-Cost Cloud Demo (`render.yaml` + `/healthz`)
-1. For web apps that normally depend on local infrastructure (Docker, Kubernetes, local DBs), include an automatic in-memory `DEMO_SANDBOX=true` fallback mode.
-2. Expose `GET /healthz` returning `200 OK`, bind `0.0.0.0:$PORT` when `PORT` or `RENDER` is set, and include `render.yaml` (`plan: free`).
+## 4. Zero-Cost Cloud Demo
+1. If the app depends on local infrastructure, include a labeled demo/sandbox fallback.
+2. For web services, expose a health check and bind the platform port.
 
-## 5. Community, License & CI Checkmark
-1. **`LICENSE`:** Standard MIT License (preserving upstream copyright notices if forked/extended).
-2. **`CONTRIBUTING.md`:** Local setup options + PR checklist.
-3. **`.github/workflows/ci.yml`:** Fast automated smoke check (syntax check, unit/sandbox test, SVG/JSON validation) so the repository displays a green passing CI badge on GitHub.
-4. **Security release check:** Complete the applicable `docs/SECURITY_CHECKLIST.md` items (or use the portable template), review high/critical dependency findings, test authorization and database policies, and record unresolved risks. A checklist is not a compliance certification.
+## 5. Security reporting, license, and CI
+1. Write `SECURITY.md` from [templates/SECURITY.md](./templates/SECURITY.md). Replace `OWNER/REPO` with the real GitHub path. Tell reporters to use GitHub security advisories, not public issues.
+2. Write `.github/ISSUE_TEMPLATE/config.yml` from [templates/ISSUE_TEMPLATE_config.yml](./templates/ISSUE_TEMPLATE_config.yml) with the same advisory URL.
+3. Add `LICENSE` (MIT unless the user chooses otherwise), `CONTRIBUTING.md`, and `CHANGELOG.md`.
+4. Add `.github/workflows/ci.yml` with a fast smoke check.
+5. Complete applicable `docs/SECURITY_CHECKLIST.md` items. A checklist is not a compliance certification.
+6. In the README contributing line, say: report security issues as described in `SECURITY.md`.
 
-## 6. Metadata Proposal Before Pushing
-1. Propose a short `kebab-case` **Repository Name**, a 1-sentence **GitHub About Description**, and 6–8 **GitHub Topics** (`kubernetes`, `ai-agents`, etc.).
-2. Confirm the target GitHub URL with the user before `git push -u origin main`.
+## 6. Metadata Before Pushing
+1. Propose a `kebab-case` repository name, a one-sentence About description, and 6–8 topics.
+2. Confirm the GitHub URL with the user before `git push -u origin main`.
+3. After the repo exists, enable private vulnerability reporting if the host supports it.

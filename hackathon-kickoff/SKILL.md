@@ -3,14 +3,17 @@ name: hackathon-kickoff
 description: >-
   Mandatory pre-coding kickoff pipeline for hackathons. Use whenever the user
   starts a new hackathon, brainstorms a hackathon idea, or asks what to do before
-  coding. Reuses known context to create a concise PRD, architecture, UI brief,
-  security checklist, and execution checklist BEFORE writing application code,
-  while applying lessons from past hackathons.
+  coding. If project skills are missing, bootstrap them first. Reuses known
+  context to create a concise PRD, architecture, UI brief, security checklist,
+  and execution checklist BEFORE writing application code.
 ---
 
 # Hackathon Kickoff Pipeline (Phase 0 — Never Skip Before Coding)
 
-Do **not** write application code until all five kickoff steps below are completed and approved by the user.
+Do **not** write application code until the kickoff steps below are completed and approved by the user.
+
+## Step 0: Make the skills visible
+If `.cursor/skills/hackathon-kickoff/SKILL.md` is missing, run `hackathon-bootstrap` first. A GitHub URL alone does not load these skills into Cursor, Grok, or other coding agents.
 
 ## Step 1: Load Lessons from Past Hackathons
 1. Read [RETRO_LOG.md](../hackathon-retro/lessons/RETRO_LOG.md) if it exists.
@@ -60,6 +63,7 @@ Copy and customize the templates from `./templates/` into the target project's `
    - Plus a **"Real vs. Simulated/Mocked"** table so the demo never breaks if an external API fails.
 4. **`docs/UI.md`** — Based on [UI_BRIEF_TEMPLATE.md](./templates/UI_BRIEF_TEMPLATE.md), describing the audience, golden-path screen, visual direction, key states, and accessibility needs. Keep choices specific to the product, not generic style bans.
 5. **`docs/SECURITY_CHECKLIST.md`** — Based on [SECURITY_CHECKLIST_TEMPLATE.md](./templates/SECURITY_CHECKLIST_TEMPLATE.md), tailored to the actual data, APIs, auth, database, and deployment. Mark irrelevant items N/A with a reason; do not claim compliance based on completing the checklist.
+6. **`SECURITY.md`** — Draft the private vulnerability reporting policy that `github-launch` will publish. Do not tell reporters to open a public issue.
 
 ## Step 5: Pre-Code Gate Sign-Off
 Present the key decisions and links to all five artifacts. Only begin scaffolding code once the user confirms the Golden Demo Path, P0 scope, UI direction, and any security risks that change the architecture.

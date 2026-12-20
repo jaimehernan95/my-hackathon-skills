@@ -22,4 +22,4 @@ Ask the user:
 2. Directly update [PRE_CODE_CHECKLIST.md](../hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md) (or `PRD_TEMPLATE.md` / `ARCHITECTURE_DIAGRAM.md`) with any new permanent check item so `hackathon-kickoff` enforces it automatically next time.
 
 ## Step 3: Sync Improvements Across Computers
-Remind or run `hackathon-drive-sync` (or `git commit && git push` inside `~/.gemini/config/skills`) so the upgraded skills are available on all machines.
+Remind or run `hackathon-drive-sync`, then `git commit && git push` from the skills pack clone. After pushing, run `sh scripts/install.sh` so Cursor and Antigravity both receive the update. Re-run `hackathon-bootstrap` in the next hackathon project.

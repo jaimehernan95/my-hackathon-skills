@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a skill, template, or install problem
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve this skills pack. Do not paste secrets, private keys, or unpublished judge feedback.
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and install path
+      placeholder: Cursor ~/.cursor/skills or Antigravity ~/.gemini/config/skills
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Pack version or commit
+      placeholder: 2.0.0 or commit SHA
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the prompt you used and the skill you expected to run.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
