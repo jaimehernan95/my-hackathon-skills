@@ -10,7 +10,7 @@ description: >-
 
 # Hackathon Skills Cross-Computer Sync (`AI-Hackathon-OS`)
 
-Keeps `~/.gemini/config/skills/` synchronized across Computer 1 and Computer 2 using **Git (`my-hackathon-skills`)** and **Google Drive (`AI-Hackathon-OS` folder)** as a backup.
+Keeps the skills pack synchronized across computers using **Git (`my-hackathon-skills`)** and **Google Drive (`AI-Hackathon-OS` folder)** as a backup. After a Git pull, run `sh scripts/install.sh` so both `~/.gemini/config/skills` and `~/.cursor/skills` stay current. Each hackathon project still needs `hackathon-bootstrap`.
 
 ## Folder Layout Synced
 ```text
