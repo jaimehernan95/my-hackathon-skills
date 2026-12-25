@@ -21,8 +21,10 @@ need CHANGELOG.md
 need LICENSE
 need .github/ISSUE_TEMPLATE/config.yml
 need .github/workflows/ci.yml
+need START.md
 need scripts/install.sh
 need scripts/bootstrap-project.sh
+need scripts/load-playbook.sh
 
 for skill in \
   hackathon-bootstrap \

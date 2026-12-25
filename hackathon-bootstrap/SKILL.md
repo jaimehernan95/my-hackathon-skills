@@ -26,13 +26,18 @@ Do this before kickoff whenever any of these are true:
 1. Find the pack. Prefer, in order:
    - the current repo if it is `my-hackathon-skills`
    - `~/src/my-hackathon-skills`
+   - `~/Downloads/my-hackathon-skills`
    - `~/.gemini/config/skills`
    - `~/.cursor/skills`
 2. Copy every skill folder into the hackathon project's `.cursor/skills/`.
-3. If the project has no `AGENTS.md`, write one that points at those skills and
-   the pipeline: bootstrap → kickoff → build → github-launch → pitch → retro.
-4. Tell the user to keep the hackathon project as the agent workspace.
-5. Continue with `hackathon-kickoff`. Do not start application code here.
+3. Load the private UI kit with `scripts/load-playbook.sh`. That copies
+   `hackathon-playbook` into `.hackathon-playbook/`, including `UI.md`,
+   `EVENT_UI.md`, `ui-starter/`, `slides-starter/`, and any prepared event notes.
+4. If the project has no `AGENTS.md`, write one that points at those skills,
+   the playbook UI kit, and the pipeline: bootstrap → kickoff → build →
+   github-launch → pitch → retro.
+5. Tell the user to keep the hackathon project as the agent workspace.
+6. Continue with `hackathon-kickoff`. Do not start application code here.
 
 If a helper script is available:
 

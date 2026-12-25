@@ -34,3 +34,4 @@ copy_skills "$HOME/.cursor/skills"
 echo
 echo "Next: in each hackathon project, run:"
 echo "  sh \"$root/scripts/bootstrap-project.sh\" /path/to/hackathon-project"
+echo "That also loads the private hackathon-playbook UI kit."

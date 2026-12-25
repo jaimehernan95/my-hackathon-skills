@@ -11,6 +11,8 @@ description: >-
 
 Read available project artifacts (`docs/PRD.md`, `docs/ARCHITECTURE.md`, `docs/UI.md`, `docs/SECURITY_CHECKLIST.md`, `README.md`) and the working demo. Reuse these facts. Save the script as `docs/VIDEO_SCRIPT.md` when working in the project repo.
 
+If a slide deck is needed, read `.hackathon-playbook/SLIDES.md` and start from `.hackathon-playbook/slides-starter/`. Also read `.hackathon-playbook/DEMO.md` for the live demo and Devpost checks.
+
 Walk through:
 - [DEMO_STORY_CHECKLIST.md](./templates/DEMO_STORY_CHECKLIST.md)
 - [THREE_MINUTE_SCRIPT_TEMPLATE.md](./templates/THREE_MINUTE_SCRIPT_TEMPLATE.md)

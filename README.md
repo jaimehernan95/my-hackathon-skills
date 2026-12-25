@@ -15,6 +15,10 @@ pipeline.
 Keep this one repo. Install it where the agent looks, then copy it into each
 hackathon project.
 
+This repo is the pipeline. The private
+[hackathon-playbook](https://github.com/jaimehernan95/hackathon-playbook) is the
+UI and slides kit. Bootstrap copies both into the hackathon project.
+
 ## Install
 
 ```sh
@@ -37,14 +41,32 @@ git -C ~/.gemini/config/skills pull
 
 ## Start every hackathon project
 
+Read [START.md](START.md) first. Sign up on the event site, create a new project
+folder, and open that folder as the Grok workspace.
+
 From the hackathon repo:
 
 ```sh
 sh ~/src/my-hackathon-skills/scripts/bootstrap-project.sh .
 ```
 
-That copies the skills into `.cursor/skills/` and writes `AGENTS.md`. Open that
-project as the agent workspace. Then say: `Run hackathon-kickoff`.
+On this computer the clone is `~/Downloads/my-hackathon-skills`, so use that path if `~/src` is missing.
+
+That copies the skills into `.cursor/skills/` and writes `AGENTS.md`. Then say:
+
+```text
+Run hackathon-bootstrap, then hackathon-kickoff.
+Use my-hackathon-skills for the pipeline.
+Use hackathon-playbook for UI.md, EVENT_UI.md, ui-starter, SLIDES.md, and DEMO.md.
+Event link:
+Rules / rubric / deadline:
+Do not write application code until I approve the kickoff docs.
+Start the interface from ui-starter, then customize the look for this event.
+Find the official starter kit and the sponsor design system. Do not copy a famous brand as the required look.
+```
+
+A GitHub URL or the Drive `HACKATHON_PLAYBOOK.md` is not enough. Grok follows
+skills it can see in the current project or in `~/.cursor/skills`.
 
 ## Pipeline
 
