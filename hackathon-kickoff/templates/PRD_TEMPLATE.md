@@ -15,7 +15,7 @@ Copy the event's exact criteria and maximum points below; rubrics vary. Record e
 ---
 
 ## 1. The 10-Word Hook
-> **[Action-oriented 10-word sentence explaining exactly what it does and for whom.]**
+> **[Action-oriented 10-word sentence explaining exactly what it does and for whom. Name the user and the outcome. Do not lead with the model, agent count, or stack.]**
 
 ---
 

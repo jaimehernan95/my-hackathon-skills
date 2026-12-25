@@ -36,6 +36,9 @@ Prefer a small, consistent visual system over generic component-heavy styling. U
 
 ## Demo readiness
 - [ ] Seeded/demo data makes the golden path reliable without paid keys.
+- [ ] First load shows a realistic result or a one-click scenario; the judge is not greeted by an empty form.
+- [ ] Browser tab title is the product name.
 - [ ] The user can recover from a failed action without refreshing or losing all progress.
 - [ ] No secrets, private data, or real user records appear in screenshots or recordings.
+- [ ] Precise numbers on screen are sourced or labeled as demo estimates.
 - **Known limitation to explain:** [If any]

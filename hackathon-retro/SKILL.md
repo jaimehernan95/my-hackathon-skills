@@ -20,6 +20,7 @@ Ask the user:
 ## Step 2: Update Persistent Lessons & Templates
 1. Append a dated entry to [RETRO_LOG.md](./lessons/RETRO_LOG.md).
 2. Directly update [PRE_CODE_CHECKLIST.md](../hackathon-kickoff/templates/PRE_CODE_CHECKLIST.md) (or `PRD_TEMPLATE.md` / `ARCHITECTURE_DIAGRAM.md`) with any new permanent check item so `hackathon-kickoff` enforces it automatically next time.
+3. If winners are public, compare our Devpost page, video, README, and live demo with the winner gallery. Save the write-up under `./lessons/` and link it from `RETRO_LOG.md`. Copy patterns, not products.
 
 ## Step 3: Sync Improvements Across Computers
 Remind or run `hackathon-drive-sync`, then `git commit && git push` from the skills pack clone. After pushing, run `sh scripts/install.sh` so Cursor and Antigravity both receive the update. Re-run `hackathon-bootstrap` in the next hackathon project.

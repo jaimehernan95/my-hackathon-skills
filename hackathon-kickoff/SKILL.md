@@ -30,6 +30,8 @@ When the user is still choosing an idea, give **five distinct ideas**. For each,
 - **Signature:** the evidence, trace, or proof that makes the outcome trustworthy.
 - **Rubric fit:** which published criteria it serves, with a short rationale and any important trade-off.
 
+Reject an idea whose hook is the model, the agent count, or the stack. After ML Empowerment Build Challenge 4.0, also read [ML_BUILD_CHALLENGE_4_RETRO.md](../hackathon-retro/lessons/ML_BUILD_CHALLENGE_4_RETRO.md): winning pages led with a named user and a 10-second decision, not a pipeline diagram. Confirm eligibility and reconcile conflicting deadline pages before kickoff artifacts are treated as final.
+
 For each supplied criterion, record its official maximum, evidence the idea can show, and the biggest gap. Use this internal evidence-readiness scale to compare ideas, not as a prediction of judge scores: **0** = missing/contradicted; **1** = unsupported claim; **2** = plausible plan or partial evidence; **3** = supported by a working test, source, or demo artifact; **4** = direct, repeatable evidence that clearly satisfies the criterion. For planning only, estimate contribution as `official maximum × readiness / 4`; label the result an internal estimate. Do not assume the event uses a 100-point total or divide criteria into idea/build categories unless its rubric does.
 
 Use the exact submission limits and deadline when comparing ideas. Do not write a final submission prompt until the user picks an idea. After they choose, draft one prompt for the required template, count its characters using the event's counting convention if specified, and keep it within the limit. If the counting convention is unknown, state the convention used.

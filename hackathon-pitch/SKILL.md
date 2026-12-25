@@ -44,9 +44,12 @@ Prepare 3 Q&A points: why existing tools fail, hardest technical decision, what 
 
 Use [DEVPOST_SUBMISSION_TEMPLATE.md](./templates/DEVPOST_SUBMISSION_TEMPLATE.md).
 - Draft early; edit until submissions close.
-- Sharp thumbnail and one-line tagline.
+- Sharp thumbnail and one-line tagline that names the user and the outcome.
+- First gallery item is the product in use, with a caption.
 - Markdown story: inspiration, what it does, how it was built, challenges, accomplishments, next steps, teammates.
 - Accurate Built with tags, live link, and explicit proof for sponsor or bonus challenges.
+- Product README and browser title use the product name. No default scaffold text.
+- After ML Build Challenge 4.0, do not sell the agent count as the idea. See [ML_BUILD_CHALLENGE_4_RETRO.md](../hackathon-retro/lessons/ML_BUILD_CHALLENGE_4_RETRO.md).
 
 ## 4. Recording and countdown
 
