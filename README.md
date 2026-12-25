@@ -37,14 +37,27 @@ git -C ~/.gemini/config/skills pull
 
 ## Start every hackathon project
 
+Read [START.md](START.md) first. Sign up on the event site, create a new project
+folder, and open that folder as the Grok workspace.
+
 From the hackathon repo:
 
 ```sh
 sh ~/src/my-hackathon-skills/scripts/bootstrap-project.sh .
 ```
 
-That copies the skills into `.cursor/skills/` and writes `AGENTS.md`. Open that
-project as the agent workspace. Then say: `Run hackathon-kickoff`.
+That copies the skills into `.cursor/skills/` and writes `AGENTS.md`. Then say:
+
+```text
+Run hackathon-bootstrap, then hackathon-kickoff.
+Use my-hackathon-skills as the source of truth.
+Event link:
+Rules / rubric / deadline:
+Do not write application code until I approve the kickoff docs.
+```
+
+A GitHub URL or the Drive `HACKATHON_PLAYBOOK.md` is not enough. Grok follows
+skills it can see in the current project or in `~/.cursor/skills`.
 
 ## Pipeline
 
