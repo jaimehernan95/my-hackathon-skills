@@ -11,6 +11,8 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - ML Empowerment Build Challenge 4.0 retro: winner-gallery comparison, CareRoute presentation gaps, and Hour-0 rules for idea hooks, eligibility, seeded first screens, and product-first submission pages.
 - `START.md` with the Grok first-message checklist for every new hackathon.
+- Bootstrap now loads the private `hackathon-playbook` UI kit into each hackathon project.
+- Per-event UI rule: keep the playbook starter, then customize for the sponsor. `START.md` now includes a copy-paste first message for Twilio Voice AI.
 
 ## [2.0.0] - 2026-12-20
 

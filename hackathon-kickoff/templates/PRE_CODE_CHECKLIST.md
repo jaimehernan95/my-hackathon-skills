@@ -16,7 +16,9 @@
 - [ ] **10-Word Hook Written:** Any non-expert understands what it does in one breath. The hook names the user and the outcome, not the architecture.
 - [ ] **`docs/PRD.md` Completed:**Scope cut by 50%—only **3 P0 features** max that directly appear on screen during the demo.
 - [ ] **`docs/ARCHITECTURE.md` Drawn:** Mermaid system diagram + Golden Demo sequence diagram + "Real vs. Mocked" fallback table complete.
-- [ ] **`docs/UI.md` Drafted:** Primary user, golden-path screen, visual direction, key states, and accessibility needs are clear; styling fits the product rather than a blanket aesthetic rule.
+- [ ] **Playbook UI Kit Loaded:** `.hackathon-playbook/UI.md`, `.hackathon-playbook/EVENT_UI.md`, and `.hackathon-playbook/ui-starter/` are in the project.
+- [ ] **Event look chosen:** Official starter kit and sponsor design system recorded, or `ui-starter` kept if the event has none. Starter demo product is not the submission.
+- [ ] **`docs/UI.md` Drafted:** Primary user, golden-path screen, visual direction, key states, and accessibility needs are clear; styling starts from the playbook kit, then follows the event look.
 - [ ] **`docs/SECURITY_CHECKLIST.md` Tailored:** Identify sensitive data, public endpoints, auth/authorization, database policies, AI/tool risks, and the highest-impact abuse path.
 - [ ] **Zero-Key / Offline Fallback Planned:** Decided how the demo still runs if Wi-Fi, K8s, or an LLM API goes down during judging (`DEMO_SANDBOX=true` / seeded realistic data).
 - [ ] **Skills Bootstrapped Into This Repo:** `.cursor/skills/` contains the hackathon skills and `AGENTS.md` tells the agent to use them.
@@ -26,7 +28,7 @@
 ---
 
 ## Gate 1: Skeleton & Mocked Happy Path (First 25% of Time)
-- [ ] **End-to-End Clickable Shell:** UI renders the 3-step Golden Demo Path with realistic seeded/mock data *before* wiring complex backend logic. First load shows a result or one-click scenario, not an empty form.
+- [ ] **End-to-End Clickable Shell:** UI starts from `.hackathon-playbook/ui-starter/` and renders the 3-step Golden Demo Path with realistic seeded/mock data *before* wiring complex backend logic. First load shows a result or one-click scenario, not an empty form.
 - [ ] **No Default Scaffold Text:** Browser tab title, README, and empty states use the product name. No leftover `Create Next App` or framework boilerplate.
 - [ ] **UI States & Accessibility:** Loading, empty, success, and error states work; main flow is keyboard-usable and readable at demo size.
 - [ ] **Early Cloud Deploy Test:** Deployed skeleton to Render / Vercel / Cloud Run early so deployment bugs don't ambush you in the final hour.

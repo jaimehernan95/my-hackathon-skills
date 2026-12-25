@@ -15,6 +15,8 @@ Do **not** write application code until the kickoff steps below are completed an
 ## Step 0: Make the skills visible
 If `.cursor/skills/hackathon-kickoff/SKILL.md` is missing, run `hackathon-bootstrap` first. A GitHub URL alone does not load these skills into Cursor, Grok, or other coding agents.
 
+Then load the UI kit. If `.hackathon-playbook/UI.md` is missing, run `scripts/load-playbook.sh` from `my-hackathon-skills`. Read `.hackathon-playbook/UI.md` and `.hackathon-playbook/EVENT_UI.md` before writing `docs/UI.md`. If a prepared event note exists, such as `.hackathon-playbook/events/TWILIO_VOICE_AI.md`, read that too. The pipeline lives in this skills pack. The screen, starter, event look, and slides live in `hackathon-playbook`.
+
 ## Step 1: Load Lessons from Past Hackathons
 1. Read [RETRO_LOG.md](../hackathon-retro/lessons/RETRO_LOG.md) if it exists.
 2. Surface the top 2–3 personal rules from previous hackathons upfront so the user does not repeat past mistakes.
@@ -63,7 +65,7 @@ Copy and customize the templates from `./templates/` into the target project's `
    - Golden Demo Sequence (`sequenceDiagram`)
    - Core State / Data Model (`erDiagram` or table)
    - Plus a **"Real vs. Simulated/Mocked"** table so the demo never breaks if an external API fails.
-4. **`docs/UI.md`** — Based on [UI_BRIEF_TEMPLATE.md](./templates/UI_BRIEF_TEMPLATE.md), describing the audience, golden-path screen, visual direction, key states, and accessibility needs. Keep choices specific to the product, not generic style bans.
+4. **`docs/UI.md`** — Based on [UI_BRIEF_TEMPLATE.md](./templates/UI_BRIEF_TEMPLATE.md), `.hackathon-playbook/UI.md`, and `.hackathon-playbook/EVENT_UI.md`. Describe the audience, golden-path screen, visual direction, key states, and accessibility needs. Start from `.hackathon-playbook/ui-starter/`, not a blank page. Then customize the look for this event: find the official starter kit and the sponsor design system, extract plumbing and visual language, and do not ship the starter demo product. A famous brand is only an example of a finished first screen. The first screen must show the product, one main action, and a readable result.
 5. **`docs/SECURITY_CHECKLIST.md`** — Based on [SECURITY_CHECKLIST_TEMPLATE.md](./templates/SECURITY_CHECKLIST_TEMPLATE.md), tailored to the actual data, APIs, auth, database, and deployment. Mark irrelevant items N/A with a reason; do not claim compliance based on completing the checklist.
 6. **`SECURITY.md`** — Draft the private vulnerability reporting policy that `github-launch` will publish. Do not tell reporters to open a public issue.
 

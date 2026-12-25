@@ -1,6 +1,8 @@
 # UI Brief: [Project Name]
 
-Keep this brief short enough to use during a hackathon. Make choices that support the user and demo; do not treat any visual style as mandatory.
+Keep this brief short enough to use during a hackathon. Make choices that support the user and demo.
+
+Load the design kit first: `.hackathon-playbook/UI.md`, `.hackathon-playbook/EVENT_UI.md`, and `.hackathon-playbook/ui-starter/`. Start the interface from that starter. Do not start from a blank unstyled page. Then customize the look for this event. Keep the starter layout unless this product needs a documented change.
 
 ## Product and audience
 - **Primary user:** [Who is using this?]
@@ -19,8 +21,10 @@ Keep this brief short enough to use during a hackathon. Make choices that suppor
 - **Remove for the demo:** [Pages, controls, or decoration that do not support the flow]
 
 ## Visual direction
-- **Mood and references:** [A few descriptive words or one reference product]
-- **Color and type:** [Readable choices with sufficient contrast]
+- **Starter:** `.hackathon-playbook/ui-starter/` (light background, dark green primary button, large headline, one task)
+- **Event look:** [Official starter kit and sponsor design system, or "keep ui-starter" if none exists]
+- **Mood and references:** Calm, clear, judge-friendly, and specific to this event. First viewport must catch the eye: product name, one promise, one action. A famous brand is only an example of finish, not the required look.
+- **Color and type:** Use the event kit when one exists; otherwise use the starter tokens unless a product change is written here
 - **Layout:** [What deserves the most space; what can be secondary]
 - **Data presentation:** [How to make important numbers, status, or evidence easy to scan]
 

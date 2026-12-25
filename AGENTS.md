@@ -7,9 +7,9 @@ personal skills directories.
 
 ## Required pipeline
 
-1. `hackathon-bootstrap` — copy skills into the hackathon repo and write `AGENTS.md`.
+1. `hackathon-bootstrap` — copy skills into the hackathon repo, load `hackathon-playbook` into `.hackathon-playbook/`, and write `AGENTS.md`.
 2. `hackathon-kickoff` — rules, idea, PRD, architecture, UI, security. No app code yet.
-3. Build the golden demo path.
+3. Build the golden demo path. Start the interface from `.hackathon-playbook/ui-starter/`, then customize the look for the event using `.hackathon-playbook/EVENT_UI.md`.
 4. `github-launch` — README, `SECURITY.md`, license, CI, secret scan.
 5. `hackathon-pitch` — demo video, Devpost page, Q&A.
 6. `hackathon-retro` — update `RETRO_LOG.md` after judging.
