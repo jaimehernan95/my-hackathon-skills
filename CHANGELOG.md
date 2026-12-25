@@ -7,6 +7,10 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- ML Empowerment Build Challenge 4.0 retro: winner-gallery comparison, CareRoute presentation gaps, and Hour-0 rules for idea hooks, eligibility, seeded first screens, and product-first submission pages.
+
 ## [2.0.0] - 2026-12-20
 
 ### Added

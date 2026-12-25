@@ -5,13 +5,15 @@
 ---
 
 ## Gate 0: Pre-Coding Lock (First 45–60 Minutes — DO NOT SKIP)
+- [ ] **Eligibility & Deadline Locked:** Confirmed who may enter, team size, original-work rules, and the deadline from both the rules page and the schedule page, with timezone. If those pages disagree, submit a day before the earlier time.
 - [ ] **Rubric & Submission Read:** Recorded the official judging criteria and weights, required submission/template and character limits, deadline and timezone; mapped each criterion to visible demo evidence without inventing scores.
-- [ ] **Idea Chosen Against Rubric:** Compared five distinct ideas by user, record, decision, and signature; selected one based on rubric fit, feasibility, and a clear demo outcome before drafting the submission prompt.
+- [ ] **Idea Chosen Against Rubric:** Compared five distinct ideas by user, record, decision, and signature; selected one based on rubric fit, feasibility, and a clear demo outcome before drafting the submission prompt. Rejected any idea whose hook is the model, agent count, or stack.
+- [ ] **Signature Moment Named:** Wrote the 10-second moment a judge must see (the decision, override, highlight, or fetched result). Tagline and first screenshot will show that moment.
 - [ ] **Rubric Evidence Scorecard:** For every official criterion, recorded its maximum, evidence, biggest gap, and internal 0–4 readiness rating; calculated planning estimates only with the published weights and marked them as non-official.
 - [ ] **Build Evidence Plan:** Identified how the deployed app will prove each implementation criterion; do not assume a separate build score or manufacture failures to chase points.
 - [ ] **Prompt Within Limit:** Drafted the final prompt only after choosing the idea and checked its character count against the event's stated limit and counting convention.
 - [ ] **Sponsor Prize Mapped:** Picked 1–2 high-fit sponsor tracks where competition is smaller.
-- [ ] **10-Word Hook Written:** Any non-expert understands what it does in one breath.
+- [ ] **10-Word Hook Written:** Any non-expert understands what it does in one breath. The hook names the user and the outcome, not the architecture.
 - [ ] **`docs/PRD.md` Completed:**Scope cut by 50%—only **3 P0 features** max that directly appear on screen during the demo.
 - [ ] **`docs/ARCHITECTURE.md` Drawn:** Mermaid system diagram + Golden Demo sequence diagram + "Real vs. Mocked" fallback table complete.
 - [ ] **`docs/UI.md` Drafted:** Primary user, golden-path screen, visual direction, key states, and accessibility needs are clear; styling fits the product rather than a blanket aesthetic rule.
@@ -24,7 +26,8 @@
 ---
 
 ## Gate 1: Skeleton & Mocked Happy Path (First 25% of Time)
-- [ ] **End-to-End Clickable Shell:** UI renders the 3-step Golden Demo Path with realistic seeded/mock data *before* wiring complex backend logic.
+- [ ] **End-to-End Clickable Shell:** UI renders the 3-step Golden Demo Path with realistic seeded/mock data *before* wiring complex backend logic. First load shows a result or one-click scenario, not an empty form.
+- [ ] **No Default Scaffold Text:** Browser tab title, README, and empty states use the product name. No leftover `Create Next App` or framework boilerplate.
 - [ ] **UI States & Accessibility:** Loading, empty, success, and error states work; main flow is keyboard-usable and readable at demo size.
 - [ ] **Early Cloud Deploy Test:** Deployed skeleton to Render / Vercel / Cloud Run early so deployment bugs don't ambush you in the final hour.
 
@@ -40,7 +43,9 @@
 
 ## Gate 3: Polish, Launch & Pitch Rehearsal (Final 25% of Time)
 - [ ] **Run `github-launch` Skill:** Product-first `README.md`, `SECURITY.md` with private advisory reporting, `MIT License`, `CONTRIBUTING.md`, `CHANGELOG.md`, passing CI, zero leaked secrets.
-- [ ] **10-Second Demo Scrub Test:** Product is on screen immediately; login and form typing are skipped; seeded data looks realistic.
+- [ ] **10-Second Demo Scrub Test:** Product is on screen immediately; login and form typing are skipped; seeded data looks realistic. No name intro, no filler, correct product name.
+- [ ] **Presentation Pass:** Devpost tagline is user + outcome; screenshots are captioned; Built With tags match the story; try-it links work signed-out; README is product-first.
+- [ ] **Numbers Labeled:** Every precise figure in the UI, video, or Devpost page is sourced or marked as a demo estimate.
 - [ ] **Incognito Browser Test:** Tested live hosted URL (`.onrender.com` / `.vercel.app`) in an Incognito window with zero local cache/cookies.
 - [ ] **T-90m Audio & Video Setup:** Browser zoomed to `125%`, Do Not Disturb ON, wired headphones (or Output=Headphones / Input=Built-in Mic to avoid Bluetooth 8kHz muffled audio), **10-second test clip** verified.
 - [ ] **Video Link & Visibility Verified:** Use a host and visibility permitted by the event; test the submitted link in a clean/incognito session.
@@ -51,3 +56,4 @@
 
 ## Gate 4: Post-Hackathon Improvement (10 Minutes After Judging)
 - [ ] **Run `hackathon-retro` Skill:** Logged what slowed us down and updated this checklist for the next hackathon!
+- [ ] **Winner Gallery Review:** After results, compared our public page with the winning pages and saved the patterns in `hackathon-retro/lessons/`.

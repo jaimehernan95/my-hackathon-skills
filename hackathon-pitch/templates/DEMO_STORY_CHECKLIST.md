@@ -4,8 +4,9 @@ Use the event's exact time cap. Many Devpost videos land around 3 to 4 minutes.
 
 ## First 10 seconds
 - [ ] Product is on screen immediately
-- [ ] No long title card, montage, or backstory
+- [ ] No long title card, montage, backstory, or "hello, my name is" intro
 - [ ] A stranger can tell what the product does
+- [ ] Spoken product name matches the Devpost title
 
 ## Show the core flow
 - [ ] Skip sign-up, login, and form typing; pre-fill or paste
